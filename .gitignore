@@ -1,4 +1,4 @@
-# .gitignore for genAi3 RAG Project
+# .gitignore for the Document RAG Assistant
 
 # Dependencies
 node_modules/
