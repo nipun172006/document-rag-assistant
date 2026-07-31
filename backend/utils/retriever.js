@@ -11,7 +11,6 @@ import { QdrantVectorStore } from "@langchain/qdrant";
 export const retrieveRelevantChunks = async (question) => {
   try {
     console.log(`\n--- Starting Retrieval Process ---`);
-    console.log(`User Question: "${question}"`);
 
     // 1. Initialize the same Embedding Model we used for storage
     // We MUST use the exact same model to turn the question into numbers
@@ -36,14 +35,7 @@ export const retrieveRelevantChunks = async (question) => {
     // We ask Qdrant to find the 6 chunks (k: 6) that are closest to our question's vector.
     const topChunks = await vectorStore.similaritySearch(question, 6);
 
-    console.log(`\nFound ${topChunks.length} relevant chunks!`);
-    
-    // 4. Print the retrieved chunks to the console for learning
-    topChunks.forEach((chunk, index) => {
-      console.log(`\n--- Result ${index + 1} ---`);
-      console.log(chunk.pageContent);
-    });
-    console.log(`\n----------------------------------`);
+    console.log(`Found ${topChunks.length} relevant chunks.`);
 
     return topChunks;
   } catch (error) {

@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import { useRef, useState } from 'react';
 import axios from 'axios';
 import './App.css';
 
