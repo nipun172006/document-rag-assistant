@@ -1,6 +1,6 @@
 # Document RAG Assistant
 
-[![CI](https://github.com/nipun172006/genAi3/actions/workflows/ci.yml/badge.svg)](https://github.com/nipun172006/genAi3/actions/workflows/ci.yml)
+[![CI](https://github.com/nipun172006/document-rag-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/nipun172006/document-rag-assistant/actions/workflows/ci.yml)
 
 A full-stack retrieval-augmented generation application for asking questions
 over uploaded PDF and CSV files. It turns document content into embeddings,
