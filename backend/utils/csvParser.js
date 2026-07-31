@@ -43,10 +43,5 @@ export const parseCSV = async (filePath) => {
     });
   });
 
-  // Show a preview of the first row
-  if (documents.length > 0) {
-    console.log(`--- Row 1 Preview ---\n${documents[0].pageContent.slice(0, 300)}\n---------------------`);
-  }
-
   return documents;
 };

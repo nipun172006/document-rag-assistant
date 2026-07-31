@@ -20,15 +20,6 @@ export const parsePDF = async (filePath) => {
 
     console.log(`Successfully extracted ${docs.length} pages from the PDF.`);
     
-    // 3. Print the extracted text to the console (as requested)
-    // We will just print the first page's text to keep the console clean,
-    // but we return all pages.
-    if (docs.length > 0) {
-        console.log("--- Extracted Text (Page 1 preview) ---");
-        console.log(docs[0].pageContent.substring(0, 500) + "..."); // Print first 500 characters
-        console.log("---------------------------------------");
-    }
-
     return docs;
   } catch (error) {
     console.error("Error parsing the PDF:", error);

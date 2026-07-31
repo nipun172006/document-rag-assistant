@@ -21,13 +21,6 @@ export const chunkDocuments = async (docs) => {
 
     console.log(`Successfully split the document into ${chunks.length} chunks.`);
     
-    // 3. Print a sample chunk to the console
-    if (chunks.length > 0) {
-      console.log("\n--- Sample Chunk (Chunk 1) ---");
-      console.log(chunks[0].pageContent);
-      console.log("------------------------------\n");
-    }
-
     return chunks;
   } catch (error) {
     console.error("Error chunking the documents:", error);
